@@ -15,7 +15,7 @@
 <a href="https://www.linkedin.com/in/mayuri-chamoli-5429b7391/">
   <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:mayurichamoli03@gmail.com">
   <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -98,7 +98,7 @@ I'm always happy to connect with developers, learn new technologies and explore 
 
 <a href="https://github.com/mayurichamoli03-bit">GitHub</a> •
 <a href="https://www.linkedin.com/in/mayuri-chamoli-5429b7391/">LinkedIn</a> •
-<a href="mailto:YOUR_EMAIL@gmail.com">Email</a>
+<a href="mailto:mayurichamoli03@gmail.com">Email</a>
 
 <br/><br/>
 
