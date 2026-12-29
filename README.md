@@ -1,67 +1,74 @@
+ <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:211238,100:7546A8&height=210&section=header&text=MAYURI%20CHAMOLI&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=Frontend%20Developer%20%7C%20B.Tech%20CSE%20Student&descSize=16&descAlignY=60&descColor=D8C6F5" />
 
-# 👋 Hi, I'm Mayuri Chamoli!
+<br/>
 
-### 💻 Frontend Developer | B.Tech CSE Student
+### 👋 Hello, I'm Mayuri!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=450&lines=Learning+New+Technologies;Building+Web+Applications;Growing+as+a+Developer" />
+**Frontend Developer | B.Tech Computer Science Engineering Student**
+
+Building responsive web experiences and exploring modern technologies.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=B58AFF&center=true&vCenter=true&width=480&lines=Learning+New+Technologies;Building+Web+Applications;Growing+as+a+Developer" />
 
 <br/>
 
 <a href="https://github.com/mayurichamoli03-bit">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/mayuri-chamoli-5429b7391/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-252033?style=for-the-badge&logo=linkedin&logoColor=B58AFF" />
 </a>
 <a href="mailto:mayurichamoli03@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-252033?style=for-the-badge&logo=gmail&logoColor=B58AFF" />
 </a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 👩🏻‍💻 About Me
 
-- 🎓 Second-year B.Tech Computer Science Engineering student at AKGEC.
+I'm a second-year B.Tech Computer Science Engineering student at **Ajay Kumar Garg Engineering College (AKGEC)**, interested in frontend development and modern web technologies.
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
 - 💻 Interested in Frontend Development and Web Technologies.
 - 🌱 Currently learning React, JavaScript and Next.js.
 - 🚀 Enjoy building practical and user-friendly web applications.
 - 🤝 Open to collaboration, learning and internship opportunities.
-- 👥 Member of Cloud Computing Cell (CCC) at AKGEC.
+- ☁️ Member of Cloud Computing Cell (CCC), AKGEC.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/C-252033?style=for-the-badge&logo=c&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/C++-252033?style=for-the-badge&logo=cplusplus&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/Java-252033?style=for-the-badge&logo=openjdk&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/JavaScript-252033?style=for-the-badge&logo=javascript&logoColor=B58AFF" />
 </p>
 
-### 🌐 Frontend Development
+### Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-252033?style=for-the-badge&logo=html5&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/CSS3-252033?style=for-the-badge&logo=css3&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/React-252033?style=for-the-badge&logo=react&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-252033?style=for-the-badge&logo=tailwindcss&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/Next.js-252033?style=for-the-badge&logo=next.js&logoColor=B58AFF" />
 </p>
 
-### ⚙️ Tools & Technologies
+### Tools & Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-252033?style=for-the-badge&logo=git&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/GitHub-252033?style=for-the-badge&logo=github&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/VS_Code-252033?style=for-the-badge&logo=visualstudiocode&logoColor=B58AFF" />
+<img src="https://img.shields.io/badge/Vercel-252033?style=for-the-badge&logo=vercel&logoColor=B58AFF" />
 </p>
 
 ---
@@ -70,19 +77,19 @@
 
 <div align="center">
 
-<img height="180" width="49%" src="https://github-readme-stats.vercel.app/api?username=mayurichamoli03-bit&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mayurichamoli03-bit&show_icons=true&theme=transparent&hide_border=true&title_color=B58AFF&icon_color=B58AFF&text_color=C9D1D9&rank_icon=github" />
 
-<img height="180" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurichamoli03-bit&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurichamoli03-bit&layout=compact&theme=transparent&hide_border=true&title_color=B58AFF&text_color=C9D1D9" />
 
 </div>
 
 ---
 
-## 🔥 GitHub Contribution Streak
+## 🔥 Contribution Streak
 
 <div align="center">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=mayurichamoli03-bit&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=mayurichamoli03-bit&theme=transparent&hide_border=true&ring=B58AFF&fire=B58AFF&currStreakLabel=B58AFF" />
 
 </div>
 
@@ -92,18 +99,22 @@
 
 <div align="center">
 
-I'm always happy to connect with developers, learn new technologies and explore opportunities.
+Always happy to connect with developers, explore new technologies and discover opportunities to learn and grow.
 
 <br/>
 
-<a href="https://github.com/mayurichamoli03-bit">GitHub</a> •
-<a href="https://www.linkedin.com/in/mayuri-chamoli-5429b7391/">LinkedIn</a> •
+<a href="https://github.com/mayurichamoli03-bit">GitHub</a> &nbsp; • &nbsp;
+<a href="https://www.linkedin.com/in/mayuri-chamoli-5429b7391/">LinkedIn</a> &nbsp; • &nbsp;
 <a href="mailto:mayurichamoli03@gmail.com">Email</a>
 
 <br/><br/>
 
-⭐ Thanks for visiting my profile!
+**Thanks for visiting my profile!**
 
-*Learning. Building. Improving.*
+*Learn • Build • Improve*
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7546A8,50:211238,100:09090B&height=110&section=footer" />
 
 </div>
